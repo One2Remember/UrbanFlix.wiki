@@ -6,6 +6,10 @@
 ![Home Page](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Home.png)
 ### Searching a movie title
 ![Movie Search](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/MovieSearch.png)
+### Upvote/Downvote
+![Brand new review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Review_base.png)
+![Same review downvoted](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Review_downvote.png)
+![Same review upvoted](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Review_upvote.png)
 
 ## Account Creation
 ### Account Creation Page
@@ -21,7 +25,6 @@
 ### Account Page
 ![Account Page](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/AccountPage.png)
 
-## Upvote/Downvote
 ## Create a Review
 ### Create Review Page
 ![Create a Review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/CreateReview.png)
