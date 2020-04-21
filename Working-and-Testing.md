@@ -38,8 +38,12 @@
 # Database Instance
 ## Account Creation
 ### Before
+![Before new account](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/db_users_before.png)
 ### After
+![After new account](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/db_users_after.png)
 
 ## Movie Review Creation
 ## Before
+![Before new review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/db_reviews_before.png)
 ## After
+![After new review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/db_reviews_after.png)
