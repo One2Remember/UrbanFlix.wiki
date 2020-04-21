@@ -36,5 +36,10 @@
 ![After](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Home%20Page_After.png)
 
 # Database Instance
+## Account Creation
 ### Before
 ### After
+
+## Movie Review Creation
+## Before
+## After
