@@ -8,6 +8,7 @@
 ![Movie Search](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/MovieSearch.png)
 ### Upvote/Downvote
 ![Brand new review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Review_base.png)
+
 ![Same review downvoted](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Review_downvote.png)
 ![Same review upvoted](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Review_upvote.png)
 
