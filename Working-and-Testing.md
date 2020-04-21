@@ -9,15 +9,17 @@
 
 ## Account Creation
 ### Account Creation Page
+![Account Creation Page](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/AccountCreatePage.png)
 ### Email or Username already exist
 ![Account Creation Failed](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/AccountCreation_Fail.png)
 
 ## Account Login
 ### Account Login Page
+![Login Page](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/AccountLogin.png)
 ### Failed Login - Incorrect Username or Email
 ![Login Failed](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/Login_Fail.png)
-
-## Account Page
+### Account Page
+![Account Page](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/AccountPage.png)
 
 ## Upvote/Downvote
 ## Create a Review
