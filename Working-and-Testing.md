@@ -16,6 +16,8 @@
 ## Account Page
 ## Upvote/Downvote
 ## Create a Review
+### Home page - Before
+### Home page - After
 
 # Database Instance
 ### Before
