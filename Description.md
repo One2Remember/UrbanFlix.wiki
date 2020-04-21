@@ -1,5 +1,4 @@
 # Design Document
 
 # State of System
-    - Everything Working
-    - Icebox Stuff, currently not implemented, future use
+The application is fully functioning with regards to the design document. Any user, with or without an account, can view movie reviews from the home page or he/she can search a movie title and a list of reviews matching that movie will appear. The list of reviews displayed on the home page and after searching are populated by the database. If the user wants to upvote or downvote or create a review, he/she can log in or create an account. Creating an account will store their login information to the database and logging into an existing account will check the database for matching credentials. 
