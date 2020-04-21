@@ -1,6 +1,10 @@
 # Testing
 
 # Work Instance
+## Movie Reviews
+### Home page view
+### Searching a movie title
+
 ## Account Creation
 ### Email and Username don't already exist
 ### Email or Username already exist
