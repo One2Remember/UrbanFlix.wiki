@@ -30,7 +30,7 @@
 
 Documentation Burndown Chart
 
-![Documentation Burndown Chart](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/GitHub_velocity_report.PNG)
+![Documentation Burndown Chart](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/GitHub_Documentation_Burndown_Report.png)
 
 Application Functionality Burndown Chart
 ![Functionality Burndown Chart](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/GitHub_MinFunc_Burndown_Report.png)
