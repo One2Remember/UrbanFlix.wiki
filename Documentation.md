@@ -16,6 +16,7 @@
 ![Discord](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/discord_proof.png)
 
 # Scrum Project Docs
+## Scrum Video
 [Scrum Meeting/Code Review YouTube Link](https://www.youtube.com/watch?v=Wh4k2GNKJJg&feature=youtu.be)
 
 ## Final Scrum Board
