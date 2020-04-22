@@ -57,8 +57,10 @@ For Integration Testing, we took a top-down approach. The first thing we impleme
 ### After
 ![After new account](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/db_users_after.png)
 
-## Movie Review Creation
-## Before
-![Before new review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/db_reviews_before.png)
-## After
-![After new review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/db_reviews_after.png)
+# Movie Review Creation
+## Before Making a New Review
+![Before new review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/db_before.png)
+## Making New Review On the App
+![Before new review phone](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/db_before_phone.png)
+## After Adding New Review
+![After new review](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/db_after.png)
