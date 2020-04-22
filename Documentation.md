@@ -28,7 +28,7 @@
 
 ### Burndown Chart
 
-Documentation Burndown Chart
+Documentation Burndown Chart (Incomplete since obviously we can't finish this until the wiki is done)
 
 ![Documentation Burndown Chart](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/GitHub_Documentation_Burndown_Report.png)
 
