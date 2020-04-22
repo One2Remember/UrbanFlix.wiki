@@ -5,11 +5,11 @@
 ### Android Studio w/Gradle
 ![Android Studio](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/android_studio.png)
 ### JUnit Test Cases
-![Junit](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/junit_test_proof.png)
+![Junit](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/junit_test_proof.PNG)
 ### Git
 ![Git](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/git_proof.png)
 ### GitHub 
-![GitHub](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/github_proof.png)
+![GitHub](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/github_proof.PNG)
 ### ZenHub
 ![ZenHub](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/zenhub_proof.png)
 ### Discord (Instead of Slack)
