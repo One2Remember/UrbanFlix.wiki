@@ -16,7 +16,7 @@
 ![Discord](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/discord_proof.png)
 
 ## Scrum Project Docs
-[Scrum Meeting/Code Review](https://www.youtube.com/watch?v=Wh4k2GNKJJg&feature=youtu.be)
+[Scrum Meeting/Code Review YouTube Link](https://www.youtube.com/watch?v=Wh4k2GNKJJg&feature=youtu.be)
 
 ### Final Scrum Board
 
@@ -28,7 +28,7 @@
 
 ### Burndown Chart
 
-Documentation Burndown Chart (Incomplete since obviously we can't finish this until the wiki is done)
+Documentation Burndown Chart (incomplete since we technically can't call this completed until the wiki is done)
 
 ![Documentation Burndown Chart](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/GitHub_Documentation_Burndown_Report.png)
 
