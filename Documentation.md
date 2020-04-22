@@ -1,7 +1,7 @@
-# Code Documentation
-[Javadoc](http://csweb01.csueastbay.edu/~su5756/UrbanFlixJavaDoc/javadoc/)
+## Code Documentation
+[Click here to view to our Javadoc!](http://csweb01.csueastbay.edu/~su5756/UrbanFlixJavaDoc/javadoc/)
 
-# Communications
+## Communications
 ### Android Studio w/Gradle
 ![Android Studio](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/android_studio.png)
 ### JUnit Test Cases
@@ -15,7 +15,7 @@
 ### Discord (Instead of Slack)
 ![Discord](https://github.com/One2Remember/UrbanFlix/blob/master/docs/Screenshots/non-gui-screenshots/discord_proof.png)
 
-# Scrum Project Docs
+## Scrum Project Docs
 [Scrum Meeting/Code Review](https://www.youtube.com/watch?v=Wh4k2GNKJJg&feature=youtu.be)
 
 ### Final Scrum Board
